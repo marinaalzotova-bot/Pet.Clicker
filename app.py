@@ -111,6 +111,7 @@ with tab_pets:
                 with c_action: 
                     if st.button(
                         f'Купить {pet_info["cost"]}',  
+                        key=f"buy_pet_{pet_key}",
                         use_container_width=True
                     ):
                         if st.session_state.score >= pet_info['cost']:
@@ -146,6 +147,7 @@ with tab_gifts:
                 with c_action: 
                     if st.button(
                         f'Купить {gift_info["cost"]}',  
+                        key=f"buy_gift_{gift_key}",
                         use_container_width=True
                     ):
                         if st.session_state.score >= gift_info['cost']:
